@@ -383,20 +383,35 @@
         ]
       },
       {
-        "symbol": "PPGN.SW",
-        "isin": "CH1110760852",
-        "_comment": "PolyPeptide Group AG",
+        "symbol": "BIOV.SW",
+        "isin": "CH0210362643",
+        "_comment": "Bioversys",
         "exchange": "Switzerland",
         "alerts": [
           {
-            "threshold": 42.00,
+            "threshold": 100.00,
             "notification": "email",
             "_comment": "Max forecast"
           },
           {
-            "threshold": 36.00,
+            "threshold": 62.00,
             "notification": "email",
-            "_comment": "NE"
+            "_comment": "Average"
+          },
+          {
+            "threshold": 40.00,
+            "notification": "email",
+            "_comment": "Min"
+          },
+          {
+            "threshold": 29.00,
+            "notification": "email",
+            "_comment": "Watch out"
+          },
+          {
+            "threshold": 28.00,
+            "notification": "email",
+            "_comment": "Entry?"
           }
         ]
       },
@@ -608,13 +623,13 @@
         "exchange": "Switzerland",
         "alerts": [
           {
-            "threshold": 150,
+            "threshold": 137,
             "notification": "email",
-            "_comment": "average/sell"
+            "_comment": "average"
           },{
-            "threshold": 130,
+            "threshold": 125,
             "notification": "email",
-            "_comment": "NE"
+            "_comment": "dip"
           }
         ]
       },
