@@ -263,17 +263,17 @@
           {
             "threshold": 700.00,
             "notification": "email",
-            "_comment": "target"
+            "_comment": "going down"
           },
           {
-            "threshold": 630.00,
+            "threshold": 650.00,
             "notification": "email",
-            "_comment": "old target"
+            "_comment": "going further down"
           },
           {
-            "threshold": 530.00,
+            "threshold": 600.00,
             "notification": "email",
-            "_comment": "NE"
+            "_comment": "Re-Entry"
           },
           {
             "threshold": 500.00,
@@ -1132,17 +1132,13 @@
         "exchange": "Switzerland",
         "alerts": [
           {
-            "threshold": 140,
+            "threshold": 130.0,
             "notification": "email",
-            "_comment": "drop"
-          }, {
-            "threshold": 131.0,
-            "notification": "email",
-            "_comment": "half the way"
+            "_comment": "check again"
           }, {
             "threshold": 123.0,
             "notification": "email",
-            "_comment": "check reasons"
+            "_comment": "re-entry?"
           }
         ]
       },
