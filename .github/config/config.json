@@ -194,22 +194,16 @@
           {
             "threshold": 500.00,
             "notification": "email",
-            "_comment": ""
-          },
-          {
-            "threshold": 400.00,
+            "_comment": "drop it"
+          }, {
+            "threshold": 480.00,
             "notification": "email",
-            "_comment": ""
+            "_comment": "Stopp loss?"
           },
           {
             "threshold": 440.00,
             "notification": "email",
             "_comment": "double"
-          },
-          {
-            "threshold": 350.00,
-            "notification": "email",
-            "_comment": "check reasons"
           }
         ]
       },
@@ -220,7 +214,7 @@
         "exchange": "Xetra",
         "alerts": [
           {
-            "threshold": 48.00,
+            "threshold": 77.00,
             "notification": "email",
             "_comment": "max forecast"
           },
@@ -228,6 +222,11 @@
             "threshold": 57.00,
             "notification": "email",
             "_comment": "double | 30 pieces"
+          },
+          {
+            "threshold": 52.00,
+            "notification": "email",
+            "_comment": "average"
           }
         ]
       },
@@ -238,19 +237,9 @@
         "exchange": "Switzerland",
         "alerts": [
           {
-            "threshold": 100.00,
+            "threshold": 80.00,
             "notification": "email",
-            "_comment": "max forecast"
-          },
-          {
-            "threshold": 120.00,
-            "notification": "email",
-            "_comment": "double"
-          },
-          {
-            "threshold": 90.00,
-            "notification": "email",
-            "_comment": "Stop Loss"
+            "_comment": "re-rentry? check"
           }
         ]
       },
